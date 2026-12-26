@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1100" height="620" fill="#ffffff"/>
+  <text x="550" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1a202c">Double Pendulum Chaos — Deterministic, but Not Predictable</text>
+  <text x="550" y="68" text-anchor="middle" font-size="14" fill="#4a5568">Two identical pendulums, starting angles differing by δ — measured divergence (RK4, dt = 0.001 s)</text>
+
+  <!-- left panel: pendulum -->
+  <rect x="30" y="95" width="330" height="360" rx="10" fill="#f7fafc" stroke="#a0aec0" stroke-dasharray="6 4"/>
+  <text x="195" y="122" text-anchor="middle" font-size="15" font-weight="700" fill="#2d3748">THE SYSTEM</text>
+  <line x1="120" y1="150" x2="270" y2="150" stroke="#2d3748" stroke-width="4"/>
+  <circle cx="195" cy="150" r="6" fill="#2d3748"/>
+  <line x1="195" y1="150" x2="285" y2="262" stroke="#6b46c1" stroke-width="4"/>
+  <circle cx="285" cy="262" r="17" fill="#6b46c1"/>
+  <text x="285" y="268" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">m1</text>
+  <line x1="285" y1="262" x2="205" y2="382" stroke="#dd6b20" stroke-width="4"/>
+  <circle cx="205" cy="382" r="17" fill="#dd6b20"/>
+  <text x="205" y="388" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">m2</text>
+  <line x1="195" y1="150" x2="195" y2="300" stroke="#a0aec0" stroke-dasharray="4 4"/>
+  <text x="238" y="215" font-size="13" fill="#6b46c1">θ1, rod l1 = 1 m</text>
+  <text x="128" y="335" font-size="13" fill="#dd6b20">θ2, rod l2 = 1 m</text>
+  <text x="195" y="428" text-anchor="middle" font-size="13" fill="#4a5568">m1 = m2 = 1 kg · g = 9.81 m/s² · no friction</text>
+
+  <!-- middle panel: flow -->
+  <rect x="395" y="95" width="330" height="360" rx="10" fill="#f7fafc" stroke="#a0aec0" stroke-dasharray="6 4"/>
+  <text x="560" y="122" text-anchor="middle" font-size="15" font-weight="700" fill="#2d3748">THE EXPERIMENT</text>
+  <rect x="435" y="140" width="250" height="52" rx="8" fill="#ebf4ff" stroke="#3182ce"/>
+  <text x="560" y="162" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a4365">Start: θ1 = θ2 = 120°, at rest</text>
+  <text x="560" y="181" text-anchor="middle" font-size="12.5" fill="#2a4365">twin offset by δ = 10⁻³ … 10⁻¹² rad</text>
+  <line x1="560" y1="192" x2="560" y2="218" stroke="#2d3748" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="435" y="220" width="250" height="52" rx="8" fill="#faf5ff" stroke="#6b46c1"/>
+  <text x="560" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#44337a">Integrate both with RK4</text>
+  <text x="560" y="261" text-anchor="middle" font-size="12.5" fill="#44337a">equations of motion, dt = 0.001 s</text>
+  <line x1="560" y1="272" x2="560" y2="298" stroke="#2d3748" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="435" y="300" width="250" height="52" rx="8" fill="#fff5eb" stroke="#dd6b20"/>
+  <text x="560" y="322" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7b341e">Measure bob-2 separation</text>
+  <text x="560" y="341" text-anchor="middle" font-size="12.5" fill="#7b341e">divergence when &gt; 0.1 m apart</text>
+  <line x1="560" y1="352" x2="560" y2="378" stroke="#2d3748" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="435" y="380" width="250" height="52" rx="8" fill="#f0fff4" stroke="#38a169"/>
+  <text x="560" y="402" text-anchor="middle" font-size="13.5" font-weight="700" fill="#22543d">Audit: energy drift check</text>
+  <text x="560" y="421" text-anchor="middle" font-size="12.5" fill="#22543d">Euler +420% vs RK4 +0.03%</text>
+
+  <!-- right panel: results -->
+  <rect x="760" y="95" width="310" height="360" rx="10" fill="#f7fafc" stroke="#a0aec0" stroke-dasharray="6 4"/>
+  <text x="915" y="122" text-anchor="middle" font-size="15" font-weight="700" fill="#2d3748">DIVERGENCE TIME</text>
+  <line x1="800" y1="410" x2="1040" y2="410" stroke="#2d3748" stroke-width="2"/>
+  <rect x="815" y="318" width="38" height="92" fill="#90cdf4"/>
+  <rect x="875" y="243" width="38" height="167" fill="#63b3ed"/>
+  <rect x="935" y="175" width="38" height="235" fill="#3182ce"/>
+  <rect x="995" y="92" width="38" height="318" fill="#2a4365" transform="translate(0,0)"/>
+  <text x="834" y="308" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2d3748">5.58 s</text>
+  <text x="894" y="233" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2d3748">10.13 s</text>
+  <text x="954" y="165" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2d3748">14.28 s</text>
+  <text x="1014" y="115" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">19.33 s</text>
+  <text x="834" y="430" text-anchor="middle" font-size="12" fill="#4a5568">δ=10⁻³</text>
+  <text x="894" y="430" text-anchor="middle" font-size="12" fill="#4a5568">10⁻⁶</text>
+  <text x="954" y="430" text-anchor="middle" font-size="12" fill="#4a5568">10⁻⁹</text>
+  <text x="1014" y="430" text-anchor="middle" font-size="12" fill="#4a5568">10⁻¹²</text>
+
+  <!-- bottom banner -->
+  <rect x="30" y="480" width="1040" height="110" rx="10" fill="#1a202c"/>
+  <text x="550" y="518" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1,000× more precise start → only ≈4.6 s more predictability</text>
+  <text x="550" y="546" text-anchor="middle" font-size="14" fill="#cbd5e0">Lyapunov exponent λ ≈ 1.5 s⁻¹ — differences grow ×e every ~0.66 s. Precision buys seconds, never multiples.</text>
+  <text x="550" y="572" text-anchor="middle" font-size="13" fill="#a0aec0">Legend: purple = first pendulum · orange = second pendulum · blue = experiment flow · green = conservation audit</text>
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#2d3748"/>
+    </marker>
+  </defs>
+</svg>
